@@ -1,0 +1,78 @@
+[
+{
+"date": "2026-12-21",
+"kind": "model",
+"id": "claude-sonnet-5-6"
+},
+{
+"date": "2026-12-21",
+"kind": "price",
+"id": "qwen-3-6-35b-a3b",
+"from": 0.315,
+"to": 0.3073
+},
+{
+"date": "2026-12-21",
+"kind": "model",
+"id": "beam-1-0"
+},
+{
+"date": "2026-12-21",
+"kind": "model",
+"id": "claude-opus-5-6"
+},
+{
+"date": "2026-12-21",
+"kind": "model",
+"id": "doubao-seed-evolving-nov-2026"
+},
+{
+"date": "2026-12-21",
+"kind": "model",
+"id": "gpt-6-luna-decisions"
+},
+{
+"date": "2026-12-21",
+"kind": "model",
+"id": "inkling-2-small"
+},
+{
+"date": "2026-12-21",
+"kind": "model",
+"id": "jev"
+},
+{
+"date": "2026-12-21",
+"kind": "model",
+"id": "deepseek-v4-flash"
+},
+{
+"date": "2026-12-21",
+"kind": "price",
+"id": "gemma-4-26b-a4b",
+"from": 0.1125,
+"to": 0.0956
+},
+{
+"date": "2026-12-21",
+"kind": "model",
+"id": "mistral-5-nano-preview"
+},
+{
+"date": "2026-12-21",
+"kind": "price",
+"id": "qwen-3-6-35b-a3b",
+"from": 0.3073,
+"to": 0.315
+},
+{
+"date": "2026-12-21",
+"kind": "model",
+"id": "qwen3-5-27b"
+},
+{
+"date": "2026-12-21",
+"kind": "model",
+"id": "qwen3-5-35b-a3b"
+}
+]

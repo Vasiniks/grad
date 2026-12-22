@@ -1,0 +1,17 @@
+__pycache__/
+.DS_Store
+pipeline/.cache/
+.playwright-mcp/
+.impeccable/
+# written by pipeline/pages.py
+site/index.html
+site/models/
+site/labs/
+site/benchmarks/
+site/compare/
+site/method/
+# kept on this computer only
+design/
+docs/
+PRODUCT.md
+.claude/
