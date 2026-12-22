@@ -1,6 +1,40 @@
 [
 {
 "date": "2026-12-22",
+"kind": "results",
+"id": "claude-opus-5-6",
+"benchmarks": [
+"OTIS Mock AIME",
+"Mystery Game Puzzles",
+"Furniture Assembly",
+"SimpleQA Verified"
+]
+},
+{
+"date": "2026-12-22",
+"kind": "results",
+"id": "claude-sonnet-5-6",
+"benchmarks": [
+"OTIS Mock AIME",
+"Mystery Game Puzzles",
+"Furniture Assembly",
+"SimpleQA Verified"
+]
+},
+{
+"date": "2026-12-22",
+"kind": "model",
+"id": "gemini-helium"
+},
+{
+"date": "2026-12-22",
+"kind": "price",
+"id": "gemma-4-26b-a4b",
+"from": 0.0956,
+"to": 0.1125
+},
+{
+"date": "2026-12-22",
 "kind": "price",
 "id": "glm-5-3-flash",
 "from": 0.0775,
