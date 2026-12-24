@@ -1,5 +1,19 @@
 [
 {
+"date": "2026-12-24",
+"kind": "price",
+"id": "inkling-2-mini",
+"from": 0.105,
+"to": 0.0433
+},
+{
+"date": "2026-12-24",
+"kind": "price",
+"id": "qwen3-5-35b-a3b",
+"from": 0.3625,
+"to": 0.355
+},
+{
 "date": "2026-12-23",
 "kind": "results",
 "id": "claude-opus-4-5",
