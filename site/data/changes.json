@@ -1,5 +1,26 @@
 [
 {
+"date": "2026-12-25",
+"kind": "price",
+"id": "deepseek-v4-pro-0813",
+"from": 0.99,
+"to": 1.98
+},
+{
+"date": "2026-12-25",
+"kind": "price",
+"id": "glm-5-3",
+"from": 0.4466,
+"to": 0.8375
+},
+{
+"date": "2026-12-25",
+"kind": "price",
+"id": "gemma-4-31b-it",
+"from": 0.25,
+"to": 0.0805
+},
+{
 "date": "2026-12-24",
 "kind": "price",
 "id": "inkling-2-mini",
