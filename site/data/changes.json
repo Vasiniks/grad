@@ -1,5 +1,33 @@
 [
 {
+"date": "2026-12-26",
+"kind": "price",
+"id": "deepseek-v4-1-flash",
+"from": 0.245,
+"to": 0.0975
+},
+{
+"date": "2026-12-26",
+"kind": "price",
+"id": "deepseek-v4-1-flash-1017",
+"from": 0.147,
+"to": 0.0963
+},
+{
+"date": "2026-12-26",
+"kind": "price",
+"id": "gemma-4-26b-a4b",
+"from": 0.1125,
+"to": 0.0844
+},
+{
+"date": "2026-12-26",
+"kind": "price",
+"id": "qwen3-5-397b-a17b",
+"from": 1.0875,
+"to": 1.275
+},
+{
 "date": "2026-12-25",
 "kind": "price",
 "id": "deepseek-v4-pro-0813",
